@@ -1,0 +1,5 @@
+/consumer exit=137 oom=false
+/producer exit=0 oom=false
+/redis exit=0 oom=false
+/redpanda exit=0 oom=false
+/redpanda-console exit=0 oom=false

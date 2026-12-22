@@ -1,0 +1,10 @@
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          322             0                 322             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6

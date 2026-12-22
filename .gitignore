@@ -1,0 +1,17 @@
+__pycache__/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Run output: only the sanitized production files below are published
+logs/*
+!logs/production-summary.md
+!logs/production-monitor.txt
+!logs/production-detector-lag.txt
+!logs/production-sender-lag.txt
+!logs/production-stats-end.txt
+!logs/production-exit-status.txt

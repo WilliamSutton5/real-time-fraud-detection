@@ -1,0 +1,5 @@
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           0.81%     109MiB / 3.828GiB     2.78%     198MB / 174MB     62.6MB / 872kB    23
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     25.7kB / 19.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.48%     71.48MiB / 3.828GiB   1.82%     139MB / 40.6MB    29.5MB / 92.7MB   6
+5f804f9cd9e4   redpanda           0.52%     497.9MiB / 3.828GiB   12.70%    110MB / 169MB     162MB / 110MB     3

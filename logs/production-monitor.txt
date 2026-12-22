@@ -1,0 +1,1376 @@
+=== Wed Dec  9 06:56:28 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.28%     103.3MiB / 3.828GiB   2.64%     190kB / 168kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.36%     82.36MiB / 3.828GiB   2.10%     13.1kB / 7.9kB    48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     151.8MiB / 3.828GiB   3.87%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.26%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           0.53%     415.8MiB / 3.828GiB   10.61%    180kB / 204kB     145MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:57:01 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.16%     103.3MiB / 3.828GiB   2.64%     231kB / 207kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.00%     82.36MiB / 3.828GiB   2.10%     13.2kB / 8.01kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     151.8MiB / 3.828GiB   3.87%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.18%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           0.31%     417.5MiB / 3.828GiB   10.65%    219kB / 246kB     147MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:57:33 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.23%     103.3MiB / 3.828GiB   2.64%     275kB / 247kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.00%     82.36MiB / 3.828GiB   2.10%     14.1kB / 8.73kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     141.9MiB / 3.828GiB   3.62%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.32%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           0.43%     418MiB / 3.828GiB     10.66%    259kB / 290kB     147MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:58:05 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.32%     103.4MiB / 3.828GiB   2.64%     318kB / 287kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.06%     82.36MiB / 3.828GiB   2.10%     14.2kB / 8.88kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.30%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           0.37%     418.1MiB / 3.828GiB   10.67%    298kB / 332kB     147MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:58:38 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.22%     103.4MiB / 3.828GiB   2.64%     362kB / 327kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.00%     82.36MiB / 3.828GiB   2.10%     15.1kB / 9.58kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.26%     39.18MiB / 3.828GiB   1.00%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           3.97%     418.2MiB / 3.828GiB   10.67%    338kB / 375kB     147MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:59:11 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.22%     103.4MiB / 3.828GiB   2.64%     405kB / 367kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.00%     82.36MiB / 3.828GiB   2.10%     15.3kB / 9.73kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     15.6kB / 10.5kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.26%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           0.24%     418.4MiB / 3.828GiB   10.67%    378kB / 418kB     148MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 06:59:44 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           0.24%     103.4MiB / 3.828GiB   2.64%     448kB / 406kB     62.2MB / 836kB   20
+76b7064b86dd   producer           0.00%     82.36MiB / 3.828GiB   2.10%     16.1kB / 10.4kB   48.1MB / 823kB   3
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.2kB / 11.7kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.24%     38.93MiB / 3.828GiB   0.99%     2.41kB / 126B     29.4MB / 0B      6
+5f804f9cd9e4   redpanda           5.37%     418.7MiB / 3.828GiB   10.68%    420kB / 464kB     148MB / 496kB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          -               0                 0               -     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:00:16 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           2.68%     106.4MiB / 3.828GiB   2.71%     1.26MB / 1.11MB   62.6MB / 836kB    20
+76b7064b86dd   producer           4.08%     82.49MiB / 3.828GiB   2.10%     358kB / 403kB     48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.6kB / 12kB     108MB / 4.1kB     7
+4c863cb19a40   redis              0.47%     40.06MiB / 3.828GiB   1.02%     444kB / 93.4kB    29.4MB / 8.19kB   6
+5f804f9cd9e4   redpanda           3.70%     420.8MiB / 3.828GiB   10.74%    1MB / 1.26MB      148MB / 1.32MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              205
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          558             0                 763             205   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          -               0                 0               -     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:00:48 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           2.26%     107.1MiB / 3.828GiB   2.73%     2.93MB / 2.58MB   62.6MB / 872kB    23
+76b7064b86dd   producer           3.45%     82.52MiB / 3.828GiB   2.11%     1.01MB / 1.15MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB     7
+4c863cb19a40   redis              0.42%     40.34MiB / 3.828GiB   1.03%     1.4MB / 307kB     29.4MB / 8.19kB   6
+5f804f9cd9e4   redpanda           3.51%     420.9MiB / 3.828GiB   10.74%    2.15MB / 2.83MB   148MB / 3.04MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              107
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          2066            0                 2173            107   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          2               0                 2               0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:01:21 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           2.13%     107.1MiB / 3.828GiB   2.73%     4.63MB / 4.08MB   62.6MB / 872kB   23
+76b7064b86dd   producer           2.34%     82.53MiB / 3.828GiB   2.11%     1.69MB / 1.93MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.40%     40.52MiB / 3.828GiB   1.03%     2.39MB / 551kB    29.4MB / 328kB   6
+5f804f9cd9e4   redpanda           2.44%     421.2MiB / 3.828GiB   10.75%    3.36MB / 4.5MB    149MB / 4.8MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              223
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          3420            0                 3643            223   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          2               0                 2               0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:01:53 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           2.82%     107.3MiB / 3.828GiB   2.74%     6.55MB / 5.78MB   62.6MB / 872kB   23
+76b7064b86dd   producer           3.53%     82.53MiB / 3.828GiB   2.11%     2.43MB / 2.79MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.47%     40.85MiB / 3.828GiB   1.04%     3.52MB / 851kB    29.4MB / 328kB   6
+5f804f9cd9e4   redpanda           3.22%     423.2MiB / 3.828GiB   10.80%    4.68MB / 6.31MB   149MB / 6.59MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              109
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          5151            0                 5260            109   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          3               0                 3               0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:02:26 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           4.26%     107.3MiB / 3.828GiB   2.74%     8.63MB / 7.64MB   62.6MB / 872kB   23
+76b7064b86dd   producer           5.59%     82.53MiB / 3.828GiB   2.11%     3.24MB / 3.71MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.65%     41.2MiB / 3.828GiB    1.05%     4.77MB / 1.2MB    29.5MB / 934kB   6
+5f804f9cd9e4   redpanda           8.59%     423.6MiB / 3.828GiB   10.81%    6.08MB / 8.23MB   149MB / 8.44MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              266
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          6739            0                 7005            266   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          7               0                 7               0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:02:58 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           3.13%     107.3MiB / 3.828GiB   2.74%     10.8MB / 9.58MB   62.6MB / 872kB   23
+76b7064b86dd   producer           4.04%     82.53MiB / 3.828GiB   2.11%     4.09MB / 4.7MB    48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.57%     41.45MiB / 3.828GiB   1.06%     6.07MB / 1.57MB   29.5MB / 934kB   6
+5f804f9cd9e4   redpanda           3.95%     423.8MiB / 3.828GiB   10.81%    7.51MB / 10.2MB   150MB / 10.3MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              142
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          8734            0                 8876            142   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          7               0                 7               0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:03:31 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           3.22%     107.3MiB / 3.828GiB   2.74%     13.3MB / 11.7MB   62.6MB / 872kB    23
+76b7064b86dd   producer           3.64%     82.53MiB / 3.828GiB   2.11%     5.02MB / 5.76MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB     7
+4c863cb19a40   redis              0.40%     42.21MiB / 3.828GiB   1.08%     7.43MB / 1.96MB   29.5MB / 1.82MB   6
+5f804f9cd9e4   redpanda           6.21%     425.8MiB / 3.828GiB   10.86%    9.18MB / 12.5MB   150MB / 12.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              31
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          10855           0                 10886           31    rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          10              0                 10              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:04:04 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           3.72%     107.3MiB / 3.828GiB   2.74%     15.8MB / 14MB     62.6MB / 872kB   23
+76b7064b86dd   producer           4.35%     82.53MiB / 3.828GiB   2.11%     6.01MB / 6.9MB    48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     17.8kB / 12.3kB   108MB / 4.1kB    7
+4c863cb19a40   redis              0.54%     42.21MiB / 3.828GiB   1.08%     9.02MB / 2.43MB   29.5MB / 3MB     6
+5f804f9cd9e4   redpanda           3.37%     426.2MiB / 3.828GiB   10.87%    10.9MB / 14.9MB   150MB / 14.3MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              223
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          12821           0                 13044           223   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          11              0                 11              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:04:37 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           3.46%     107.3MiB / 3.828GiB   2.74%     18.6MB / 16.3MB   62.6MB / 872kB   23
+76b7064b86dd   producer           4.34%     82.54MiB / 3.828GiB   2.11%     7.04MB / 8.08MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.4kB / 13.5kB   108MB / 4.1kB    8
+4c863cb19a40   redis              0.46%     42.49MiB / 3.828GiB   1.08%     10.6MB / 2.91MB   29.5MB / 3MB     6
+5f804f9cd9e4   redpanda           7.26%     428.5MiB / 3.828GiB   10.93%    12.7MB / 17.4MB   151MB / 16.4MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              70
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          15293           0                 15363           70    rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          14              0                 14              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:05:09 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           3.60%     107.3MiB / 3.828GiB   2.74%     21.5MB / 18.9MB   62.6MB / 872kB   23
+76b7064b86dd   producer           4.94%     82.53MiB / 3.828GiB   2.11%     8.21MB / 9.42MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.6kB / 13.8kB   108MB / 4.1kB    8
+4c863cb19a40   redis              0.58%     42.82MiB / 3.828GiB   1.09%     12.3MB / 3.41MB   29.5MB / 4.5MB   6
+5f804f9cd9e4   redpanda           3.80%     428.9MiB / 3.828GiB   10.94%    14.7MB / 20.1MB   152MB / 18.6MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              287
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          17564           0                 17851           287   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          17              0                 17              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:05:42 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           5.03%     107.5MiB / 3.828GiB   2.74%     24.7MB / 21.6MB   62.6MB / 872kB   23
+76b7064b86dd   producer           4.92%     82.54MiB / 3.828GiB   2.11%     9.42MB / 10.8MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB    8
+4c863cb19a40   redis              0.54%     43.19MiB / 3.828GiB   1.10%     14.2MB / 3.98MB   29.5MB / 4.5MB   6
+5f804f9cd9e4   redpanda           3.58%     431MiB / 3.828GiB     11.00%    16.7MB / 23MB     152MB / 20.8MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              86
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          20418           0                 20504           86    rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          18              0                 18              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:06:15 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           4.82%     107.5MiB / 3.828GiB   2.74%     28MB / 24.5MB     62.6MB / 872kB    23
+76b7064b86dd   producer           5.29%     82.54MiB / 3.828GiB   2.11%     10.7MB / 12.2MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.58%     43.58MiB / 3.828GiB   1.11%     16.2MB / 4.58MB   29.5MB / 6.37MB   6
+5f804f9cd9e4   redpanda           4.14%     431.2MiB / 3.828GiB   11.00%    18.9MB / 26MB     153MB / 23MB      3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              275
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          23033           0                 23308           275   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          21              0                 22              1     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:06:47 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           4.45%     107.5MiB / 3.828GiB   2.74%     31.5MB / 27.6MB   62.6MB / 872kB    23
+76b7064b86dd   producer           5.95%     82.53MiB / 3.828GiB   2.11%     12.1MB / 13.8MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.46%     44.04MiB / 3.828GiB   1.12%     18.3MB / 5.22MB   29.5MB / 6.37MB   6
+5f804f9cd9e4   redpanda           4.51%     433.5MiB / 3.828GiB   11.06%    21.2MB / 29.1MB   153MB / 25.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              108
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          26280           0                 26388           108   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          26              0                 26              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:07:19 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           4.16%     107.5MiB / 3.828GiB   2.74%     35.3MB / 30.9MB   62.6MB / 872kB    23
+76b7064b86dd   producer           5.17%     82.53MiB / 3.828GiB   2.11%     13.5MB / 15.5MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.52%     45MiB / 3.828GiB      1.15%     20.7MB / 5.92MB   29.5MB / 8.65MB   6
+5f804f9cd9e4   redpanda           3.37%     435.6MiB / 3.828GiB   11.11%    23.7MB / 32.7MB   154MB / 27.8MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              390
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          29301           0                 29691           390   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          33              0                 33              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:07:52 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.44%     107.5MiB / 3.828GiB   2.74%     39.2MB / 34.3MB   62.6MB / 872kB    23
+76b7064b86dd   producer           6.07%     82.55MiB / 3.828GiB   2.11%     15.1MB / 17.2MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.60%     45.46MiB / 3.828GiB   1.16%     23.1MB / 6.64MB   29.5MB / 8.65MB   6
+5f804f9cd9e4   redpanda           4.48%     435.9MiB / 3.828GiB   11.12%    26.1MB / 36.2MB   154MB / 30.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              111
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          33101           0                 33212           111   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          37              0                 37              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:08:25 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           4.92%     107.5MiB / 3.828GiB   2.74%     43.3MB / 37.9MB   62.6MB / 872kB    23
+76b7064b86dd   producer           6.04%     82.54MiB / 3.828GiB   2.11%     16.7MB / 19MB     48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.71%     46MiB / 3.828GiB      1.17%     25.7MB / 7.42MB   29.5MB / 11.4MB   6
+5f804f9cd9e4   redpanda           7.91%     453.6MiB / 3.828GiB   11.57%    28.6MB / 39.8MB   155MB / 32.8MB    6
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              400
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          36536           0                 36936           400   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          44              0                 44              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:08:57 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.49%     108.4MiB / 3.828GiB   2.76%     47.6MB / 41.6MB   62.6MB / 872kB    23
+76b7064b86dd   producer           6.87%     82.55MiB / 3.828GiB   2.11%     18.4MB / 20.9MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     19.8kB / 14.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.58%     46.62MiB / 3.828GiB   1.19%     28.5MB / 8.27MB   29.5MB / 11.4MB   6
+5f804f9cd9e4   redpanda           4.54%     440MiB / 3.828GiB     11.23%    31.1MB / 43.5MB   155MB / 35.4MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              78
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          40940           0                 41018           78    rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          48              0                 48              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:09:29 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.77%     108.1MiB / 3.828GiB   2.76%     52.2MB / 45.6MB   62.6MB / 872kB    23
+76b7064b86dd   producer           7.24%     83.69MiB / 3.828GiB   2.14%     20.1MB / 22.9MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.3kB / 15.2kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.72%     47.34MiB / 3.828GiB   1.21%     31.5MB / 9.17MB   29.5MB / 14.7MB   6
+5f804f9cd9e4   redpanda           4.58%     442.1MiB / 3.828GiB   11.28%    33.9MB / 47.6MB   155MB / 38.2MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              508
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          44894           0                 45402           508   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              2
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          58              0                 60              2     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:10:02 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.57%     108.1MiB / 3.828GiB   2.76%     57.1MB / 49.9MB   62.6MB / 872kB    23
+76b7064b86dd   producer           7.26%     83.69MiB / 3.828GiB   2.14%     22.1MB / 25.1MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.66%     48.12MiB / 3.828GiB   1.23%     34.8MB / 10.1MB   29.5MB / 14.7MB   6
+5f804f9cd9e4   redpanda           4.69%     444.4MiB / 3.828GiB   11.34%    36.8MB / 51.8MB   156MB / 41.1MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              190
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          49894           0                 50084           190   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          69              0                 69              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:10:35 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           7.20%     108.2MiB / 3.828GiB   2.76%     62.2MB / 54.3MB   62.6MB / 872kB    23
+76b7064b86dd   producer           9.60%     83.69MiB / 3.828GiB   2.14%     24.2MB / 27.4MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.90%     48.94MiB / 3.828GiB   1.25%     38.2MB / 11.1MB   29.5MB / 18.5MB   6
+5f804f9cd9e4   redpanda           6.58%     446.5MiB / 3.828GiB   11.39%    39.8MB / 56.3MB   157MB / 44MB      3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              489
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          54541           0                 55030           489   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          78              0                 78              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:11:07 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.81%     108.2MiB / 3.828GiB   2.76%     67.7MB / 59.1MB   62.6MB / 872kB    23
+76b7064b86dd   producer           7.61%     83.69MiB / 3.828GiB   2.14%     26.4MB / 29.8MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              1.63%     51.87MiB / 3.828GiB   1.32%     41.9MB / 12.3MB   29.5MB / 18.5MB   6
+5f804f9cd9e4   redpanda           6.88%     448.8MiB / 3.828GiB   11.45%    42.9MB / 61.1MB   157MB / 47.1MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              147
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          60312           0                 60459           147   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          87              0                 87              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:11:39 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           6.27%     108.2MiB / 3.828GiB   2.76%     73.5MB / 64.2MB   62.6MB / 872kB    23
+76b7064b86dd   producer           8.30%     83.95MiB / 3.828GiB   2.14%     28.6MB / 32.3MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.82%     51.99MiB / 3.828GiB   1.33%     46MB / 13.4MB     29.5MB / 23.1MB   6
+5f804f9cd9e4   redpanda           4.18%     450.5MiB / 3.828GiB   11.49%    46.2MB / 66.1MB   157MB / 50.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              696
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          65589           0                 66285           696   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          94              0                 94              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:12:12 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.10%     108.2MiB / 3.828GiB   2.76%     79.6MB / 69.5MB   62.6MB / 872kB    23
+76b7064b86dd   producer           8.14%     83.95MiB / 3.828GiB   2.14%     31.1MB / 35MB     48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.51%     52.78MiB / 3.828GiB   1.35%     50.2MB / 14.7MB   29.5MB / 28.4MB   6
+5f804f9cd9e4   redpanda           7.90%     452.6MiB / 3.828GiB   11.55%    49.6MB / 71.2MB   157MB / 53.5MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              220
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          72274           0                 72494           220   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          97              0                 97              0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:12:45 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           5.36%     108.2MiB / 3.828GiB   2.76%     86MB / 75.1MB     62.6MB / 872kB    23
+76b7064b86dd   producer           9.02%     83.7MiB / 3.828GiB    2.14%     33.7MB / 37.9MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.49%     53.73MiB / 3.828GiB   1.37%     54.7MB / 16MB     29.5MB / 28.4MB   6
+5f804f9cd9e4   redpanda           4.73%     454.6MiB / 3.828GiB   11.60%    53.2MB / 76.8MB   157MB / 56.9MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              679
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          78373           0                 79052           679   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          107             0                 107             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:13:17 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           7.63%     108.3MiB / 3.828GiB   2.76%     93MB / 81.3MB     62.6MB / 872kB    23
+76b7064b86dd   producer           11.99%    83.95MiB / 3.828GiB   2.14%     36.4MB / 40.8MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              1.07%     54.75MiB / 3.828GiB   1.40%     59.7MB / 17.5MB   29.5MB / 34.5MB   6
+5f804f9cd9e4   redpanda           6.09%     456.6MiB / 3.828GiB   11.65%    57MB / 82.7MB     158MB / 60.6MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              189
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          86072           0                 86261           189   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          122             0                 123             1     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:13:49 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           6.92%     108.3MiB / 3.828GiB   2.76%     100MB / 87.8MB    62.6MB / 872kB    23
+76b7064b86dd   producer           10.55%    83.7MiB / 3.828GiB    2.14%     39.4MB / 44.2MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     21.6kB / 15.6kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.87%     56MiB / 3.828GiB      1.43%     65MB / 19MB       29.5MB / 34.5MB   6
+5f804f9cd9e4   redpanda           5.34%     458.7MiB / 3.828GiB   11.70%    60.9MB / 88.8MB   158MB / 64.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              873
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          93125           0                 93998           873   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              2
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          134             0                 136             2     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:14:22 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           7.77%     108.3MiB / 3.828GiB   2.76%     108MB / 94.7MB    62.6MB / 872kB    23
+76b7064b86dd   producer           10.71%    83.7MiB / 3.828GiB    2.14%     42.5MB / 47.5MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23kB / 16.5kB     108MB / 4.1kB     8
+4c863cb19a40   redis              0.84%     57.22MiB / 3.828GiB   1.46%     70.7MB / 20.7MB   29.5MB / 41.5MB   6
+5f804f9cd9e4   redpanda           4.70%     462.9MiB / 3.828GiB   11.81%    65.2MB / 95.6MB   158MB / 68.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              352
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          101890          0                 102242          352   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          151             0                 151             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:14:55 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           7.74%     108.3MiB / 3.828GiB   2.76%     117MB / 102MB     62.6MB / 872kB    23
+76b7064b86dd   producer           11.80%    83.7MiB / 3.828GiB    2.14%     45.7MB / 51MB     48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.3kB / 16.8kB   108MB / 4.1kB     8
+4c863cb19a40   redis              1.34%     58.55MiB / 3.828GiB   1.49%     76.7MB / 22.5MB   29.5MB / 41.5MB   6
+5f804f9cd9e4   redpanda           15.02%    464.9MiB / 3.828GiB   11.86%    69.5MB / 102MB    158MB / 72.4MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              927
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          110032          0                 110959          927   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              4
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          164             0                 168             4     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:15:27 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           6.52%     108.4MiB / 3.828GiB   2.77%     125MB / 109MB     62.6MB / 872kB    23
+76b7064b86dd   producer           12.68%    83.7MiB / 3.828GiB    2.14%     49.1MB / 54.7MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.91%     60.01MiB / 3.828GiB   1.53%     83.2MB / 24.4MB   29.5MB / 49.5MB   6
+5f804f9cd9e4   redpanda           5.04%     468.9MiB / 3.828GiB   11.96%    74.1MB / 110MB    159MB / 76.7MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              331
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          120189          0                 120520          331   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          184             0                 184             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:15:59 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           8.37%     108.5MiB / 3.828GiB   2.77%     135MB / 118MB     62.6MB / 872kB    23
+76b7064b86dd   producer           11.06%    83.7MiB / 3.828GiB    2.14%     52.8MB / 58.7MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              1.02%     61.46MiB / 3.828GiB   1.57%     90.3MB / 26.5MB   29.5MB / 49.5MB   6
+5f804f9cd9e4   redpanda           7.29%     472.9MiB / 3.828GiB   12.06%    78.9MB / 118MB    159MB / 81.3MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1188
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          129596          0                 130784          1188  rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          196             0                 196             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:16:32 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           9.08%     108.5MiB / 3.828GiB   2.77%     145MB / 127MB     62.6MB / 872kB    23
+76b7064b86dd   producer           12.28%    83.7MiB / 3.828GiB    2.14%     56.7MB / 62.9MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              2.44%     66.96MiB / 3.828GiB   1.71%     97.8MB / 28.6MB   29.5MB / 58.6MB   6
+5f804f9cd9e4   redpanda           4.67%     477.1MiB / 3.828GiB   12.17%    84MB / 126MB      160MB / 86MB      3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              365
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          141373          0                 141738          365   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              2
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          211             0                 213             2     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:17:05 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           6.53%     108.6MiB / 3.828GiB   2.77%     155MB / 136MB     62.6MB / 872kB    23
+76b7064b86dd   producer           13.48%    83.7MiB / 3.828GiB    2.14%     60.7MB / 67.2MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.76%     66.55MiB / 3.828GiB   1.70%     106MB / 30.9MB    29.5MB / 58.6MB   6
+5f804f9cd9e4   redpanda           4.96%     481.2MiB / 3.828GiB   12.28%    89.2MB / 134MB    160MB / 90.9MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1207
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          152095          0                 153302          1207  rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              4
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          224             0                 228             4     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:17:37 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           8.08%     108.7MiB / 3.828GiB   2.77%     166MB / 146MB     62.6MB / 872kB   23
+76b7064b86dd   producer           13.81%    83.73MiB / 3.828GiB   2.14%     65.1MB / 71.9MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB    8
+4c863cb19a40   redis              1.13%     68.04MiB / 3.828GiB   1.74%     114MB / 33.5MB    29.5MB / 69MB    6
+5f804f9cd9e4   redpanda           4.67%     485.2MiB / 3.828GiB   12.38%    94.8MB / 144MB    160MB / 96.1MB   3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              329
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          165680          0                 166009          329   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          244             0                 244             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:18:10 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+72207cbca2cf   consumer           9.54%     108.8MiB / 3.828GiB   2.77%     178MB / 156MB     62.6MB / 872kB   23
+76b7064b86dd   producer           14.52%    83.95MiB / 3.828GiB   2.14%     69.7MB / 76.9MB   48.1MB / 823kB   6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB    8
+4c863cb19a40   redis              1.15%     69.32MiB / 3.828GiB   1.77%     123MB / 36.1MB    29.5MB / 69MB    6
+5f804f9cd9e4   redpanda           4.72%     489.2MiB / 3.828GiB   12.48%    101MB / 154MB     161MB / 102MB    3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1534
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          178099          0                 179633          1534  rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              1
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          265             0                 266             1     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:18:42 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           8.71%     109.1MiB / 3.828GiB   2.78%     191MB / 168MB     62.6MB / 872kB    23
+76b7064b86dd   producer           12.77%    83.71MiB / 3.828GiB   2.14%     74.6MB / 82.1MB   48.1MB / 823kB    6
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              1.09%     70.73MiB / 3.828GiB   1.80%     134MB / 39.1MB    29.5MB / 80.5MB   6
+5f804f9cd9e4   redpanda           9.36%     493.4MiB / 3.828GiB   12.59%    107MB / 164MB     161MB / 107MB     3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              539
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          193617          0                 194156          539   rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          292             0                 292             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:19:15 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           0.28%     109MiB / 3.828GiB     2.78%     198MB / 174MB     62.6MB / 872kB    23
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     23.6kB / 17.3kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.40%     71.48MiB / 3.828GiB   1.82%     139MB / 40.6MB    29.5MB / 80.5MB   6
+5f804f9cd9e4   redpanda           0.57%     497.4MiB / 3.828GiB   12.69%    110MB / 169MB     162MB / 110MB     3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          201109          0                 201109          0     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          322             0                 322             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:19:47 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           0.26%     109MiB / 3.828GiB     2.78%     198MB / 174MB     62.6MB / 872kB    23
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     25.2kB / 18.5kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.35%     71.48MiB / 3.828GiB   1.82%     139MB / 40.6MB    29.5MB / 92.7MB   6
+5f804f9cd9e4   redpanda           4.22%     497.4MiB / 3.828GiB   12.69%    110MB / 169MB     162MB / 110MB     3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          201109          0                 201109          0     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          322             0                 322             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:20:20 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           0.31%     109MiB / 3.828GiB     2.78%     198MB / 174MB     62.6MB / 872kB    23
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     25.5kB / 18.8kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.48%     71.48MiB / 3.828GiB   1.82%     139MB / 40.6MB    29.5MB / 92.7MB   6
+5f804f9cd9e4   redpanda           0.63%     497.5MiB / 3.828GiB   12.69%    110MB / 169MB     162MB / 110MB     3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          201109          0                 201109          0     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          322             0                 322             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
+=== Wed Dec  9 07:20:52 UTC 2026 ===
+=== CPU AND MEMORY ===
+CONTAINER ID   NAME               CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+72207cbca2cf   consumer           0.35%     109MiB / 3.828GiB     2.78%     198MB / 174MB     62.6MB / 872kB    23
+8a4689d25982   redpanda-console   0.00%     142.3MiB / 3.828GiB   3.63%     25.7kB / 19.1kB   108MB / 4.1kB     8
+4c863cb19a40   redis              0.47%     71.48MiB / 3.828GiB   1.82%     139MB / 40.6MB    29.5MB / 92.7MB   6
+5f804f9cd9e4   redpanda           0.72%     497.5MiB / 3.828GiB   12.69%    110MB / 169MB     162MB / 110MB     3
+=== FRAUD DETECTOR KAFKA LAG ===
+GROUP                  fraud-detectors
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/0
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC   PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+swipes  0          201109          0                 201109          0     rdkafka-68a134cc-9bf6-44f2-901a-8ee2ed044a24  rdkafka    172.21.0.6
+=== ALERT SENDER KAFKA LAG ===
+GROUP                  alert-sender
+COORDINATOR-NODE       0
+COORDINATOR-PARTITION  __consumer_offsets/2
+STATE                  Stable
+BALANCER               range
+MEMBERS                1
+TOTAL-LAG              0
+
+TOPIC         PARTITION  CURRENT-OFFSET  LOG-START-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                     CLIENT-ID  HOST
+fraud-alerts  0          322             0                 322             0     rdkafka-32e492df-b40c-41a0-8842-9effef3182bc  rdkafka    172.21.0.6
